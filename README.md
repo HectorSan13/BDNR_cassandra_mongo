@@ -1,1 +1,6 @@
-# BDNR_cassandra_mongo
+# BDNR_Project
+
+Intengrantes:
+Héctor Sandoval 
+Carlos Zatarain
+Sofía Mercado
